@@ -1,0 +1,15 @@
+/* ORBIT: negro espacial, índigo, violeta y plata */
+:root,[data-theme="dark"]{
+  --bg:#05040C;--bg2:#0B0820;--card:#0E0A26;--text:#F4F2FF;--text2:#C9D1E0;--muted:#A9A4C8;
+  --violet:#A78BFA;--violet-d:#8B5CF6;--indigo:#4F46E5;--silver:#C9D1E0;
+  --glow:rgba(139,92,246,.45);--line:rgba(167,139,250,.28);--nav:rgba(5,4,12,.78);--on-accent:#0B0820;
+  --nebula:radial-gradient(ellipse at 85% 0%,rgba(99,60,220,.38),transparent 52%),radial-gradient(ellipse at 0% 55%,rgba(55,40,170,.28),transparent 50%);
+  color-scheme:dark;
+}
+[data-theme="light"]{
+  --bg:#F3F1FC;--bg2:#E7E3F8;--card:#FFFFFF;--text:#140E33;--text2:#2A2060;--muted:#4D4778;
+  --violet:#6D3FE0;--violet-d:#5B2FD0;--indigo:#3B2BA8;--silver:#5B6478;
+  --glow:rgba(91,47,208,.22);--line:rgba(91,47,208,.28);--nav:rgba(243,241,252,.86);--on-accent:#FFFFFF;
+  --nebula:radial-gradient(ellipse at 85% 0%,rgba(139,92,246,.2),transparent 52%);
+  color-scheme:light;
+}

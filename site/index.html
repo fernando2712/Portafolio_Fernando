@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VERDANT | Luis Fernando Santos Guerrero — Portafolio & CV Digital</title>
+  <meta name="description" content="Portafolio profesional y CV digital de Luis Fernando Santos Guerrero, estudiante de Ingeniería en Informática en el ITESI. Redes, servidores, bases de datos y desarrollo web.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="ambient-canvas" aria-hidden="true"></div>
+
+  <!-- NAVEGACIÓN -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand-mark" aria-label="Inicio VERDANT">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>VERDANT</span>
+      </a>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links" id="navLinks">
+          <li><a class="nav-link active" href="#inicio">Inicio</a></li>
+          <li><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li><a class="nav-link" href="#formacion">Formación</a></li>
+          <li><a class="nav-link" href="#habilidades">Habilidades</a></li>
+          <li><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li><a class="nav-link" href="#trayectoria">Trayectoria</a></li>
+          <li><a class="nav-link" href="#curriculum">Currículum</a></li>
+          <li><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Cambiar tema"></button>
+        <a href="assets/docs/CV_Harvard.pdf" download="CV_Harvard_Luis_Fernando_Santos.pdf" class="btn btn-sm btn-primary nav-cv-desktop">
+          Descargar CV
+        </a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal is-visible">
+          <span class="hero-eyebrow mono">VERDANT · ITESI Informática</span>
+          <h1 class="hero-title" id="heroName">Luis Fernando Santos Guerrero</h1>
+          <p class="hero-subtitle" id="heroRole"></p>
+          <p class="hero-description" id="heroSummary"></p>
+
+          <div class="interest-tags" id="heroInterests"></div>
+
+          <div class="hero-cta-group">
+            <a href="#proyectos" class="btn btn-primary">Explorar proyectos</a>
+            <a href="assets/docs/CV_Harvard.pdf" download="CV_Harvard_Luis_Fernando_Santos.pdf" class="btn btn-secondary">Descargar CV</a>
+            <a href="#contacto" class="btn btn-ghost">Contacto</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal is-visible" aria-hidden="true">
+          <div class="verdant-orb-stage" id="verdantOrbStage">
+            <canvas id="verdantCanvas"></canvas>
+            <div class="orb-ring orb-ring-outer"></div>
+            <div class="orb-ring orb-ring-mid"></div>
+            <div class="orb-core">
+              <svg class="orb-core-svg" viewBox="0 0 120 120" fill="none">
+                <path d="M60 14C80 28 96 44 96 66C96 86 80 102 60 102C40 102 24 86 24 66C24 44 40 28 60 14Z" stroke="#EEF0F8" stroke-width="2" fill="rgba(7,27,21,0.35)"/>
+                <path d="M60 22V94M60 48L80 38M60 66L38 54M60 76L82 66" stroke="#C9D1E0" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="60" cy="48" r="3.5" fill="#FFFFFF"/>
+                <circle cx="80" cy="38" r="3" fill="#C9D1E0"/>
+                <circle cx="38" cy="54" r="3" fill="#A78BFA"/>
+                <circle cx="82" cy="66" r="3" fill="#EEF0F8"/>
+              </svg>
+            </div>
+            <div class="hero-badge-floating">
+              <strong class="mono">7.º Semestre · ITESI</strong>
+              <span>Redes · Servidores · Web</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">01 · Perfil Profesional</span>
+          <h2 class="section-title">Sobre mí</h2>
+          <p class="section-desc">Formación técnica, compromiso en equipo y enfoque en infraestructura y desarrollo de software.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="surface-card about-text reveal" id="aboutParagraphs"></article>
+          <div class="strengths-list reveal" id="strengthsList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMACIÓN ACADÉMICA -->
+    <section id="formacion" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">02 · Educación y Certificaciones</span>
+          <h2 class="section-title">Formación Académica</h2>
+          <p class="section-desc">Trayectoria educativa verificada y certificaciones complementarias obtenidas.</p>
+        </div>
+
+        <div class="education-grid reveal" id="educationGrid"></div>
+
+        <div class="certs-strip reveal" id="certificationsGrid"></div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES TECNOLÓGICAS -->
+    <section id="habilidades" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">03 · Stack Técnico</span>
+          <h2 class="section-title">Habilidades Tecnológicas</h2>
+          <p class="section-desc">Herramientas, lenguajes, bases de datos y servicios de red aplicados en proyectos académicos.</p>
+        </div>
+
+        <div class="filter-bar reveal" id="skillFilterBar"></div>
+        <div class="skills-grid reveal" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- PORTAFOLIO DE PROYECTOS -->
+    <section id="proyectos" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">04 · Evidencias Académicas</span>
+          <h2 class="section-title">Portafolio de Proyectos</h2>
+          <p class="section-desc">Proyectos académicos documentados con objetivos, funcionalidades, participación y resultados reales.</p>
+        </div>
+
+        <div class="filter-bar reveal" id="projectFilterBar"></div>
+        <div class="projects-grid reveal" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- TRAYECTORIA -->
+    <section id="trayectoria" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">05 · Evolución</span>
+          <h2 class="section-title">Trayectoria</h2>
+          <p class="section-desc">Línea del tiempo de hitos personales, formación académica, proyectos y reconocimientos.</p>
+        </div>
+
+        <div class="timeline reveal" id="timelineList"></div>
+      </div>
+    </section>
+
+    <!-- CURRÍCULUM HARVARD -->
+    <section id="curriculum" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">06 · Formato ATS</span>
+          <h2 class="section-title">Currículum Harvard</h2>
+          <p class="section-desc">Documento independiente optimizado para sistemas ATS, listo para previsualizar, imprimir o descargar.</p>
+        </div>
+
+        <div class="surface-card cv-panel reveal">
+          <div class="cv-actions-col">
+            <div>
+              <h3 style="font-size:1.15rem;margin-bottom:0.5rem;">CV_Harvard.pdf</h3>
+              <p style="font-size:0.9rem;color:var(--text-muted);">
+                Versión formal de una página diseñada bajo el estándar Harvard para postulaciones a prácticas profesionales, residencias y puestos de TI.
+              </p>
+            </div>
+            <div class="cv-action-buttons">
+              <a href="assets/docs/CV_Harvard.pdf" download="CV_Harvard_Luis_Fernando_Santos.pdf" class="btn btn-primary">
+                Descargar CV en PDF
+              </a>
+              <button type="button" class="btn btn-secondary" id="printCvBtn">
+                Imprimir Currículum
+              </button>
+              <a href="assets/docs/CV_Harvard.pdf" target="_blank" rel="noopener" class="btn btn-ghost">
+                Ver en pantalla completa
+              </a>
+            </div>
+          </div>
+
+          <div class="cv-preview-frame">
+            <iframe id="cvIframe" src="assets/docs/CV_Harvard.pdf" title="Vista previa de CV Harvard en PDF"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag mono">07 · Comunicación Directa</span>
+          <h2 class="section-title">Contacto</h2>
+          <p class="section-desc">Medios directos y verificados para oportunidades de prácticas profesionales, residencias o proyectos de TI.</p>
+        </div>
+
+        <div class="contact-grid reveal">
+          <article class="surface-card contact-card">
+            <span class="contact-label mono">Correo electrónico</span>
+            <a id="contactEmail" class="contact-value" href="mailto:santosguerrerol58@gmail.com">santosguerrerol58@gmail.com</a>
+            <p class="contact-hint">Clic para abrir tu cliente de correo directamente.</p>
+          </article>
+
+          <article class="surface-card contact-card">
+            <span class="contact-label mono">Teléfono</span>
+            <a id="contactPhone" class="contact-value" href="tel:+524622459340">462 245 9340</a>
+            <p class="contact-hint">Disponible para llamadas o mensajes de contacto laboral.</p>
+          </article>
+
+          <article class="surface-card contact-card">
+            <span class="contact-label mono">Ubicación</span>
+            <span id="contactLocation" class="contact-value">Irapuato, Guanajuato, México</span>
+            <p class="contact-hint">Disponibilidad para modalidad presencial, híbrida o remota.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span id="footerText">© 2026 Luis Fernando Santos Guerrero · VERDANT</span>
+      <a href="#inicio" class="mono" style="color:var(--violet);">↑ Volver arriba</a>
+    </div>
+  </footer>
+
+  <!-- MODAL DE DETALLES DE PROYECTO -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Cerrar ventana">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script defer src="data/portfolio-data.js"></script>
+  <script defer src="js/animations.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>
